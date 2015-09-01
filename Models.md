@@ -1,7 +1,3 @@
-# Backbone extension
-
-### Models
-
 Define a nested model structure is simple and straight forwards.
 
 ```javascript
